@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TaskFlow Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<div>
+<h1>TaskFlow Pro</h1>
+<p>Görev Yönetim Paneli</p>
+</div>
+
+<button id="themeBtn">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+</header>
+
+<section class="dashboard">
+
+<div class="card">
+<h3 id="totalTasks">0</h3>
+<span>Toplam Görev</span>
+</div>
+
+<div class="card">
+<h3 id="completedTasks">0</h3>
+<span>Tamamlanan</span>
+</div>
+
+<div class="card">
+<h3 id="pendingTasks">0</h3>
+<span>Bekleyen</span>
+</div>
+
+<div class="card">
+<h3 id="successRate">0%</h3>
+<span>Başarı Oranı</span>
+</div>
+
+</section>
+
+<section class="add-task">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Yeni görev giriniz..."
+>
+
+<select id="priority">
+
+<option value="Düşük">Düşük</option>
+
+<option value="Orta">Orta</option>
+
+<option value="Yüksek">Yüksek</option>
+
+</select>
+
+<button onclick="addTask()">
+<i class="fa-solid fa-plus"></i>
+Ekle
+</button>
+
+</section>
+
+<section>
+
+<input
+type="text"
+id="search"
+placeholder="Görev ara..."
+onkeyup="searchTask()"
+>
+
+</section>
+
+<section class="progress-area">
+
+<div class="progress-bar">
+
+<div id="progressFill"></div>
+
+</div>
+
+<p id="progressText">0% Tamamlandı</p>
+
+</section>
+
+<section id="taskList"></section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
