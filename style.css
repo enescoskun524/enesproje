@@ -1,3 +1,17 @@
+header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo-area img{
+    width:120px;
+    height:120px;
+    border-radius:15px;
+}
+
+
+
 *{
 margin:0;
 padding:0;
@@ -180,4 +194,10 @@ gap:15px;
 align-items:flex-start;
 }
 
+.hero{
+    margin:20px 0;
 }
+
+
+}
+
